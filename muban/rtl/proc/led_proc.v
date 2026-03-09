@@ -29,7 +29,7 @@ led_disp u_led_disp(
     .led_o 	(led_o  )
 );
 
-always @(posedge clk or posedge rst) begin
+always @(posedge clk_1s or posedge rst) begin
     if ( rst ) begin
         led_i <= 8'b1111_1111; //初始状态，LED全灭
     end else begin

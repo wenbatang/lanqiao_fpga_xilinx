@@ -1,0 +1,22 @@
+F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/led_disp.v {1 {vlog -work work -vopt -stats=none F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/led_disp.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module led_disp
+
+Top level modules:
+	led_disp
+
+} {} {}} F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/key_read.v {1 {vlog -work work -vopt -stats=none F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/key_read.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module key_read
+
+Top level modules:
+	key_read
+
+} {} {}} F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/clock.v {1 {vlog -work work -vopt -stats=none F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/clock.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module clock
+
+Top level modules:
+	clock
+
+} {} {}}

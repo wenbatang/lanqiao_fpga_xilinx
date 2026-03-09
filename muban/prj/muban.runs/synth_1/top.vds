@@ -1,0 +1,272 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Mar  9 20:46:32 2026
+# Process ID: 28312
+# Current directory: F:/work/bluebridge/lanqiao_fpga_xilinx/muban/prj/muban.runs/synth_1
+# Command line: vivado.exe -log top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top.tcl
+# Log file: F:/work/bluebridge/lanqiao_fpga_xilinx/muban/prj/muban.runs/synth_1/top.vds
+# Journal file: F:/work/bluebridge/lanqiao_fpga_xilinx/muban/prj/muban.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source top.tcl -notrace
+Command: synth_design -top top -part xc7s6ftgb196-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7s6'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7s6'
+INFO: [Device 21-403] Loading part xc7s6ftgb196-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 28248
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1109.910 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'top' [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/top.v:1]
+	Parameter MODE_NONE bound to: 3'b100 
+	Parameter MODE_0 bound to: 3'b000 
+	Parameter MODE_1 bound to: 3'b001 
+	Parameter MODE_2 bound to: 3'b010 
+	Parameter MODE_3 bound to: 3'b011 
+INFO: [Synth 8-6157] synthesizing module 'key_proc' [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/key_proc.v:1]
+	Parameter MODE_NONE bound to: 3'b100 
+	Parameter MODE_0 bound to: 3'b000 
+	Parameter MODE_1 bound to: 3'b001 
+	Parameter MODE_2 bound to: 3'b010 
+	Parameter MODE_3 bound to: 3'b011 
+INFO: [Synth 8-6157] synthesizing module 'clock' [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/clock.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'clock' (1#1) [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/clock.v:1]
+INFO: [Synth 8-6157] synthesizing module 'key_read' [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/key_read.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'key_read' (2#1) [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/key_read.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'key_proc' (3#1) [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/key_proc.v:1]
+INFO: [Synth 8-6157] synthesizing module 'led_proc' [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/led_proc.v:1]
+	Parameter MODE_OFF bound to: 3'b000 
+	Parameter MODE_BLINK bound to: 3'b001 
+	Parameter MODE_SHIFT_LEFT bound to: 3'b010 
+	Parameter MODE_SHIFT_RIGHT bound to: 3'b011 
+	Parameter MODE_ALTERNATE bound to: 3'b100 
+INFO: [Synth 8-6157] synthesizing module 'led_disp' [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/led_disp.v:1]
+	Parameter LED_OFF bound to: 8'b11111111 
+INFO: [Synth 8-6155] done synthesizing module 'led_disp' (4#1) [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/led_disp.v:1]
+INFO: [Synth 8-155] case statement is not full and has no default [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/led_proc.v:36]
+INFO: [Synth 8-6155] done synthesizing module 'led_proc' (5#1) [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/led_proc.v:1]
+INFO: [Synth 8-6157] synthesizing module 'seg_proc' [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/seg_proc.v:1]
+INFO: [Synth 8-6157] synthesizing module 'seg_disp' [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/seg_disp.v:1]
+	Parameter SEG0 bound to: 8'b11000000 
+	Parameter SEG1 bound to: 8'b11111001 
+	Parameter SEG2 bound to: 8'b10100100 
+	Parameter SEG3 bound to: 8'b10110000 
+	Parameter SEG4 bound to: 8'b10011001 
+	Parameter SEG5 bound to: 8'b10010010 
+	Parameter SEG6 bound to: 8'b10000010 
+	Parameter SEG7 bound to: 8'b11111000 
+	Parameter SEG8 bound to: 8'b10000000 
+	Parameter SEG9 bound to: 8'b10010000 
+	Parameter SEGNONE bound to: 8'b11111111 
+WARNING: [Synth 8-6090] variable 'pos_o' is written by both blocking and non-blocking assignments, entire logic could be removed [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/seg_disp.v:47]
+INFO: [Synth 8-6155] done synthesizing module 'seg_disp' (6#1) [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/seg_disp.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'seg_proc' (7#1) [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/seg_proc.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'top' (8#1) [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/top.v:1]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1120.480 ; gain = 10.570
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1120.480 ; gain = 10.570
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1120.480 ; gain = 10.570
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1120.480 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/prj/muban.srcs/constrs_1/new/muban.xdc]
+Finished Parsing XDC File [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/prj/muban.srcs/constrs_1/new/muban.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [F:/work/bluebridge/lanqiao_fpga_xilinx/muban/prj/muban.srcs/constrs_1/new/muban.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1228.477 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1228.477 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1228.477 ; gain = 118.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7s6ftgb196-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1228.477 ; gain = 118.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1228.477 ; gain = 118.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1228.477 ; gain = 118.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 3     
+	   2 Input    3 Bit       Adders := 1     
++---XORs : 
+	   2 Input      4 Bit         XORs := 1     
++---Registers : 
+	                8 Bit    Registers := 4     
+	                4 Bit    Registers := 4     
+	                3 Bit    Registers := 2     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   7 Input   32 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 3     
+	   7 Input    8 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 4     
+	   6 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 10 (col length:20)
+BRAMs: 10 (col length: RAMB18 20 RAMB36 10)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1228.477 ; gain = 118.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 1228.477 ; gain = 118.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 1228.477 ; gain = 118.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 1232.992 ; gain = 123.082
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1241.719 ; gain = 131.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1241.719 ; gain = 131.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1241.719 ; gain = 131.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1241.719 ; gain = 131.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1241.719 ; gain = 131.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1241.719 ; gain = 131.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    36|
+|3     |LUT1   |     2|
+|4     |LUT2   |   190|
+|5     |LUT3   |    10|
+|6     |LUT4   |     1|
+|7     |LUT5   |     9|
+|8     |LUT6   |    15|
+|9     |FDCE   |   108|
+|10    |FDPE   |    26|
+|11    |FDRE   |     3|
+|12    |FDSE   |    12|
+|13    |IBUF   |     6|
+|14    |OBUF   |    24|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1241.719 ; gain = 131.809
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:06 ; elapsed = 00:00:10 . Memory (MB): peak = 1241.719 ; gain = 23.812
+Synthesis Optimization Complete : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1241.719 ; gain = 131.809
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1253.824 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 36 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1253.824 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+32 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:14 . Memory (MB): peak = 1253.824 ; gain = 143.914
+INFO: [Common 17-1381] The checkpoint 'F:/work/bluebridge/lanqiao_fpga_xilinx/muban/prj/muban.runs/synth_1/top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file top_utilization_synth.rpt -pb top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Mar  9 20:46:49 2026...
