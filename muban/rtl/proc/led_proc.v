@@ -11,16 +11,18 @@ localparam [2:0] MODE_ON = 3'b000,
                  MODE_SHIFT_RIGHT = 3'b011,
                  MODE_ALTERNATE = 3'b100;
 
-wire clk_1s;
+wire tick_1s;
 reg[7:0] led_i;
 
-clock u_clock_led(
-    .clk     	(clk      ),
-    .rst     	(rst      ),
-    .clk_in  	(50_000_000   ),
-    .clk_out 	(1  ),
-    .clk_o   	(clk_1s    )
+clock #(
+    .SYS_CLK   	(50_000_000  ),
+    .TICK_FREQ 	(1         ))
+u_clock_1s(
+    .clk    	(clk     ),
+    .rst    	(rst     ),
+    .tick_o 	(tick_1s  )
 );
+
 
 led_disp u_led_disp(
     .clk   	(clk    ),
@@ -29,10 +31,10 @@ led_disp u_led_disp(
     .led_o 	(led_o  )
 );
 
-always @(posedge clk_1s or posedge rst) begin
+always @(posedge clk or posedge rst) begin
     if ( rst ) begin
         led_i <= 8'b1111_1111; //初始状态，LED全灭
-    end else begin
+    end else if (tick_1s) begin
         case (mode_i)
             MODE_ON: led_i <= 8'b0001_0001; // LED灭两个
             MODE_OFF: led_i <= 8'b1011_1011; // LED亮两个

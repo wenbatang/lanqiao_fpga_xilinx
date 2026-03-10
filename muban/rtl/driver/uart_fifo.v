@@ -197,12 +197,12 @@ always @(posedge clk or posedge rst) begin
         rx_str_valid <= 1'b0;
         user_rx_rd   <= 1'b0;
     
-    // 收到完整字符串并在外层读取后，清空历史记录，防止残影
-    if (rx_str_valid) begin
-        rx_str_data <= 64'd0;
-    end
+        // 收到完整字符串并在外层读取后，清空历史记录，防止残影
+        if (rx_str_valid) begin
+            rx_str_data <= 64'd0;
+        end
 
-    case (rx_state)
+        case (rx_state)
         1'b0: begin
             // 只要有数据，就抓取
             if (!user_rx_empty) begin

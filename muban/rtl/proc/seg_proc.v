@@ -7,18 +7,21 @@ module seg_proc(
     output wire [7:0] wela   
 );
 
-wire clk_1k;
+wire tick_1k;
 reg [2:0] bits;
 reg [3:0] now_num;
 reg now_dp;
 
-clock u_clock_1k(
-    .clk     	(clk      ),
-    .rst     	(rst      ),
-    .clk_in  	(50_000_000   ),
-    .clk_out 	(1_000  ),
-    .clk_o   	(clk_1k    )
+
+clock #(
+    .SYS_CLK   	(50_000_000  ),
+    .TICK_FREQ 	(1_000         ))
+u_clock(
+    .clk    	(clk     ),
+    .rst    	(rst     ),
+    .tick_o 	(tick_1k  )
 );
+
 
 always @(*) begin
     now_dp <= dp[7-bits];
@@ -26,21 +29,31 @@ always @(*) begin
     
 end
 
+// output declaration of module seg_disp
+reg [7:0] disp;
+reg [7:0] pos_o;
+
 seg_disp u_seg_disp(
-    .clk_1k 	(clk_1k  ),
-    .rst    	(rst     ),
-    .dp     	(now_dp      ),
-    .data   	(now_num    ),
-    .pos_i  	(bits   ),
-    .disp   	(dula    ),
-    .pos_o  	(wela   )
+    .clk     	(clk      ),
+    .rst     	(rst      ),
+    .tick_1k 	(tick_1k  ),
+    .dp      	(dp       ),
+    .data    	(data     ),
+    .pos_i   	(pos_i    ),
+    .disp    	(disp     ),
+    .pos_o   	(pos_o    )
 );
 
-always @(posedge clk_1k or posedge rst) begin
+
+always @(posedge clk or posedge rst) begin
     if (rst) begin
-        bits <= 3'b0;
-    end else begin
-        bits <= bits + 3'b1;
+        bits <= 3'd0;
+    end else if (tick_1k) begin
+        if (bits == 3'd7) begin
+            bits <= 3'd0;
+        end else begin
+            bits <= bits + 1'b1;
+        end
     end
 end
 

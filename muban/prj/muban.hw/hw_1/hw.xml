@@ -22,7 +22,7 @@
     <Object name="xc7s6_0" gui_info="">
       <Properties Property="FULL_PROBES.FILE" value=""/>
       <Properties Property="PROBES.FILE" value=""/>
-      <Properties Property="PROGRAM.HW_BITSTREAM" value="E:/softare_FPGA/vivado/root/Vivado/2020.2/data/xicom/cfgmem/bitfile/spi_xc7s6_pullnone.bit"/>
+      <Properties Property="PROGRAM.HW_BITSTREAM" value="$_project_name_.runs/impl_1/top.bit"/>
       <Properties Property="PROGRAM.HW_CFGMEM_PART" value="w25q128bv-spi-x1_x2_x4"/>
       <Properties Property="SLR.COUNT" value="1"/>
     </Object>

@@ -94,6 +94,8 @@ read_verilog -library xil_defaultlib {
   F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/led_proc.v
   F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/seg_disp.v
   F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/seg_proc.v
+  F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/uart.v
+  F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/uart_fifo.v
   F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/top.v
 }
 OPTRACE "Adding files" END { }

@@ -1,7 +1,7 @@
 Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-| Date         : Mon Mar  9 20:46:49 2026
+| Date         : Tue Mar 10 17:39:47 2026
 | Host         : DESKTOP-SO28C04 running 64-bit major release  (build 9200)
 | Command      : report_utilization -file top_utilization_synth.rpt -pb top_utilization_synth.pb
 | Design       : top
@@ -30,14 +30,14 @@ Table of Contents
 +-------------------------+------+-------+-----------+-------+
 |        Site Type        | Used | Fixed | Available | Util% |
 +-------------------------+------+-------+-----------+-------+
-| Slice LUTs*             |  184 |     0 |      3750 |  4.91 |
-|   LUT as Logic          |  184 |     0 |      3750 |  4.91 |
+| Slice LUTs*             |  854 |     0 |      3750 | 22.77 |
+|   LUT as Logic          |  854 |     0 |      3750 | 22.77 |
 |   LUT as Memory         |    0 |     0 |      2400 |  0.00 |
-| Slice Registers         |  149 |     0 |      7500 |  1.99 |
-|   Register as Flip Flop |  149 |     0 |      7500 |  1.99 |
+| Slice Registers         | 1513 |     0 |      7500 | 20.17 |
+|   Register as Flip Flop | 1513 |     0 |      7500 | 20.17 |
 |   Register as Latch     |    0 |     0 |      7500 |  0.00 |
-| F7 Muxes                |    0 |     0 |      4000 |  0.00 |
-| F8 Muxes                |    0 |     0 |      2000 |  0.00 |
+| F7 Muxes                |  136 |     0 |      4000 |  3.40 |
+| F8 Muxes                |   64 |     0 |      2000 |  3.20 |
 +-------------------------+------+-------+-----------+-------+
 * Warning! The Final LUT count, after physical optimizations and full implementation, is typically lower. Run opt_design after synthesis, if not already completed, for a more realistic count.
 
@@ -54,10 +54,10 @@ Table of Contents
 | 0     |            _ |         Set |            - |
 | 0     |            _ |       Reset |            - |
 | 0     |          Yes |           - |            - |
-| 26    |          Yes |           - |          Set |
-| 108   |          Yes |           - |        Reset |
-| 12    |          Yes |         Set |            - |
-| 3     |          Yes |       Reset |            - |
+| 30    |          Yes |           - |          Set |
+| 436   |          Yes |           - |        Reset |
+| 8     |          Yes |         Set |            - |
+| 1039  |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
@@ -90,7 +90,7 @@ Table of Contents
 +-----------------------------+------+-------+-----------+-------+
 |          Site Type          | Used | Fixed | Available | Util% |
 +-----------------------------+------+-------+-----------+-------+
-| Bonded IOB                  |   30 |     0 |       100 | 30.00 |
+| Bonded IOB                  |   32 |     0 |       100 | 32.00 |
 | PHY_CONTROL                 |    0 |     0 |         2 |  0.00 |
 | PHASER_REF                  |    0 |     0 |         2 |  0.00 |
 | OUT_FIFO                    |    0 |     0 |         8 |  0.00 |
@@ -143,19 +143,21 @@ Table of Contents
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| LUT2     |  190 |                 LUT |
-| FDCE     |  108 |        Flop & Latch |
-| CARRY4   |   36 |          CarryLogic |
-| FDPE     |   26 |        Flop & Latch |
-| OBUF     |   24 |                  IO |
-| LUT6     |   15 |                 LUT |
-| FDSE     |   12 |        Flop & Latch |
-| LUT3     |   10 |                 LUT |
-| LUT5     |    9 |                 LUT |
-| IBUF     |    6 |                  IO |
-| FDRE     |    3 |        Flop & Latch |
-| LUT1     |    2 |                 LUT |
-| LUT4     |    1 |                 LUT |
+| FDRE     | 1039 |        Flop & Latch |
+| LUT6     |  459 |                 LUT |
+| FDCE     |  436 |        Flop & Latch |
+| LUT2     |  241 |                 LUT |
+| MUXF7    |  136 |               MuxFx |
+| LUT5     |  130 |                 LUT |
+| LUT3     |   82 |                 LUT |
+| LUT4     |   79 |                 LUT |
+| MUXF8    |   64 |               MuxFx |
+| CARRY4   |   50 |          CarryLogic |
+| FDPE     |   30 |        Flop & Latch |
+| OBUF     |   25 |                  IO |
+| LUT1     |    8 |                 LUT |
+| FDSE     |    8 |        Flop & Latch |
+| IBUF     |    7 |                  IO |
 | BUFG     |    1 |               Clock |
 +----------+------+---------------------+
 

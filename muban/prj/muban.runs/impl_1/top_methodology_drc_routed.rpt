@@ -1,7 +1,7 @@
 Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -----------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-| Date         : Mon Mar  9 20:47:20 2026
+| Date         : Tue Mar 10 17:40:17 2026
 | Host         : DESKTOP-SO28C04 running 64-bit major release  (build 9200)
 | Command      : report_methodology -file top_methodology_drc_routed.rpt -pb top_methodology_drc_routed.pb -rpx top_methodology_drc_routed.rpx
 | Design       : top
@@ -23,14 +23,15 @@ Table of Contents
           Floorplan: design_1
       Design limits: <entire design considered>
              Max violations: <unlimited>
-             Violations found: 52
+             Violations found: 55
 +-----------+------------------+------------------------------------------------+------------+
 | Rule      | Severity         | Description                                    | Violations |
 +-----------+------------------+------------------------------------------------+------------+
 | TIMING-6  | Critical Warning | No common primary clock between related clocks | 1          |
 | TIMING-7  | Critical Warning | No common node between related clocks          | 1          |
 | TIMING-17 | Critical Warning | Non-clocked sequential cell                    | 42         |
-| TIMING-18 | Warning          | Missing input or output delay                  | 8          |
+| TIMING-18 | Warning          | Missing input or output delay                  | 10         |
+| ULMTCS-1  | Warning          | Control Sets use limits recommend reduction    | 1          |
 +-----------+------------------+------------------------------------------------+------------+
 
 2. REPORT DETAILS
@@ -257,42 +258,57 @@ Related violations: <none>
 
 TIMING-18#1 Warning
 Missing input or output delay  
-An output delay is missing on led_o[0] relative to clock(s) clk
+An input delay is missing on rx_i relative to clock(s) clk
 Related violations: <none>
 
 TIMING-18#2 Warning
 Missing input or output delay  
-An output delay is missing on led_o[1] relative to clock(s) clk
+An output delay is missing on led_o[0] relative to clock(s) clk
 Related violations: <none>
 
 TIMING-18#3 Warning
 Missing input or output delay  
-An output delay is missing on led_o[2] relative to clock(s) clk
+An output delay is missing on led_o[1] relative to clock(s) clk
 Related violations: <none>
 
 TIMING-18#4 Warning
 Missing input or output delay  
-An output delay is missing on led_o[3] relative to clock(s) clk
+An output delay is missing on led_o[2] relative to clock(s) clk
 Related violations: <none>
 
 TIMING-18#5 Warning
 Missing input or output delay  
-An output delay is missing on led_o[4] relative to clock(s) clk
+An output delay is missing on led_o[3] relative to clock(s) clk
 Related violations: <none>
 
 TIMING-18#6 Warning
 Missing input or output delay  
-An output delay is missing on led_o[5] relative to clock(s) clk
+An output delay is missing on led_o[4] relative to clock(s) clk
 Related violations: <none>
 
 TIMING-18#7 Warning
 Missing input or output delay  
-An output delay is missing on led_o[6] relative to clock(s) clk
+An output delay is missing on led_o[5] relative to clock(s) clk
 Related violations: <none>
 
 TIMING-18#8 Warning
 Missing input or output delay  
+An output delay is missing on led_o[6] relative to clock(s) clk
+Related violations: <none>
+
+TIMING-18#9 Warning
+Missing input or output delay  
 An output delay is missing on led_o[7] relative to clock(s) clk
+Related violations: <none>
+
+TIMING-18#10 Warning
+Missing input or output delay  
+An output delay is missing on tx_o relative to clock(s) clk
+Related violations: <none>
+
+ULMTCS-1#1 Warning
+Control Sets use limits recommend reduction  
+This design uses 154 control sets (vs. available limit of 2000, determined by 1 control set per CLB). This exceeds the control set use guideline of 7.5 percent. This is at a level where reduction is RECOMMENDED (see UG949). Use report_control_sets to get more details.
 Related violations: <none>
 
 

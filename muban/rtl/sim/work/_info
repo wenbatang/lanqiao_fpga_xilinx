@@ -10,7 +10,7 @@ z2
 cModel Technology
 dF:/work/bluebridge/PRJ/demo1/rtl/sim
 vclock
-Z0 !s110 1773058272
+Z0 !s110 1773122215
 !i10b 1
 !s100 j_kY128=^4nPNkg1jL?VA2
 Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
@@ -19,14 +19,14 @@ Z2 dF:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/sim
 w1772860672
 8F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/clock.v
 FF:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/clock.v
-!i122 0
+!i122 17
 L0 1 29
 Z3 VDg1SIo80bB@j0V0VzS_@n1
 Z4 OL;L;2020.4;71
 r1
 !s85 0
 31
-Z5 !s108 1773058272.000000
+Z5 !s108 1773122215.000000
 !s107 F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/clock.v|
 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/clock.v|
 !i113 0
@@ -35,14 +35,14 @@ Z7 tCvgOpt 0
 vkey_proc
 R0
 !i10b 1
-!s100 NgdWWF;NTXG2DcEahk@A>2
+!s100 2I02a?cLb@BM9;Ja_BRCg2
 R1
-IbT_T^TORV06W;lEg=TKIY1
+I12Qc3Rii7OIE7m8<bo@d43
 R2
-w1773057134
+w1773059926
 8F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/key_proc.v
 FF:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/key_proc.v
-!i122 4
+!i122 21
 L0 1 49
 R3
 R4
@@ -65,7 +65,7 @@ R2
 w1773057045
 8F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/key_read.v
 FF:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/key_read.v
-!i122 1
+!i122 18
 L0 1 25
 R3
 R4
@@ -88,7 +88,7 @@ R2
 w1772862108
 8F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/led_disp.v
 FF:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/led_disp.v
-!i122 2
+!i122 19
 L0 1 18
 R3
 R4
@@ -104,14 +104,14 @@ R7
 vled_proc
 R0
 !i10b 1
-!s100 ^:Qak_bS1H9BR96PiS`[P1
+!s100 dP1l9R2?A_YKnLJb:IH<M2
 R1
-I?6@gD1ak[1oIQ@P0BH`bH3
+I>eR?IA7[zN2Vngmkg@@El2
 R2
-w1772862186
+w1773060703
 8F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/led_proc.v
 FF:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/led_proc.v
-!i122 5
+!i122 22
 L0 1 45
 R3
 R4
@@ -127,14 +127,14 @@ R7
 vseg_disp
 R0
 !i10b 1
-!s100 Q36gDkki@4Ndc9l5_X:e13
+!s100 ikSCb^=Zd8XWfR1?>]Z3c2
 R1
-Ig:GV4A[mBFjn08FOSVg853
+I=oa3bNaEXYNE@HY@74SH72
 R2
-w1773055920
+w1773059859
 8F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/seg_disp.v
 FF:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/seg_disp.v
-!i122 3
+!i122 20
 L0 1 50
 R3
 R4
@@ -150,14 +150,14 @@ R7
 vseg_proc
 R0
 !i10b 1
-!s100 eF3HIzOK;n<KK`=[V:zM03
+!s100 RNoBjnRS@=B4TROVSL2kI1
 R1
-IHQmmag?R:Z9CzWJgH4EG60
+I]`kLFeM70zYLGBohfKN<f2
 R2
-w1773057339
+w1773059600
 8F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/seg_proc.v
 FF:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/seg_proc.v
-!i122 6
+!i122 23
 L0 1 47
 R3
 R4
@@ -171,25 +171,94 @@ R5
 R6
 R7
 vtop
-R0
+!s110 1773133943
 !i10b 1
-!s100 JmkI3:Zb6k@lCkFOCgDG71
+!s100 <dlJ38BXUfahERce7WdAP3
 R1
-Igk0>gBFX:5N:6f_Y9g97m2
+I9Fo7iYG7N3oTRh0i9BIbU0
 R2
-w1773058204
+w1773133934
 8F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/top.v
 FF:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/top.v
-!i122 7
-L0 1 79
+!i122 34
+L0 3 171
 R3
 R4
 r1
 !s85 0
 31
-R5
+!s108 1773133943.000000
 !s107 F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/top.v|
 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/proc/top.v|
+!i113 0
+R6
+R7
+vuart
+!s110 1773132853
+!i10b 1
+!s100 <aDgG^jjSPD=TVd:LnG[j3
+R1
+ITT]9WJDDILR9]M1YaB;HM3
+R2
+w1773129543
+8F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/uart.v
+FF:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/uart.v
+!i122 33
+L0 1 120
+R3
+R4
+r1
+!s85 0
+31
+!s108 1773132853.000000
+!s107 F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/uart.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/uart.v|
+!i113 0
+R6
+R7
+vuart_fifo
+!s110 1773132845
+!i10b 1
+!s100 UaaZC`cmhm8[nP@6_dJIf2
+R1
+I0;Z_7E0lzz6DiV1;nMnXa3
+R2
+w1773132538
+8F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/uart_fifo.v
+FF:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/uart_fifo.v
+!i122 31
+L0 1 209
+R3
+R4
+r1
+!s85 0
+31
+!s108 1773132845.000000
+!s107 F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/uart_fifo.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/uart_fifo.v|
+!i113 0
+R6
+R7
+vuart_tx
+!s110 1773067065
+!i10b 1
+!s100 I7i@2>dKYdPJkD`admogO2
+R1
+I1cQQ26UZYU88bXLCVQzS=3
+R2
+w1773066574
+8F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/uart_tx.v
+FF:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/uart_tx.v
+!i122 16
+L0 1 106
+R3
+R4
+r1
+!s85 0
+31
+!s108 1773067065.000000
+!s107 F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/uart_tx.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|F:/work/bluebridge/lanqiao_fpga_xilinx/muban/rtl/driver/uart_tx.v|
 !i113 0
 R6
 R7
