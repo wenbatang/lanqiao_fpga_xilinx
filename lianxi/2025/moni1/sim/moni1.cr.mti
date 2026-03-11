@@ -1,0 +1,36 @@
+F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni1/rtl/driver/led_disp.v {1 {vlog -work work -vopt -stats=none F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni1/rtl/driver/led_disp.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module led_disp
+
+Top level modules:
+	led_disp
+
+} {} {}} F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni1/rtl/driver/key_read.v {1 {vlog -work work -vopt -stats=none F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni1/rtl/driver/key_read.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module key_read
+
+Top level modules:
+	key_read
+
+} {} {}} F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni1/rtl/user/led_proc.v {1 {vlog -work work -vopt -stats=none F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni1/rtl/user/led_proc.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module led_proc
+
+Top level modules:
+	led_proc
+
+} {} {}} F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni1/rtl/user/key_proc.v {1 {vlog -work work -vopt -stats=none F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni1/rtl/user/key_proc.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module key_proc
+
+Top level modules:
+	key_proc
+
+} {} {}} F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni1/rtl/user/counter.v {1 {vlog -work work -vopt -stats=none F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni1/rtl/user/counter.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module counter
+
+Top level modules:
+	counter
+
+} {} {}}
