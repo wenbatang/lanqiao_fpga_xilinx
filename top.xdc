@@ -70,3 +70,8 @@ set_property IOSTANDARD LVCMOS33 [get_ports tx_o]
 set_property PACKAGE_PIN F12 [get_ports tx_o]
 set_property IOSTANDARD LVCMOS33 [get_ports rx_i]
 set_property PACKAGE_PIN E12 [get_ports rx_i]
+
+set_property PACKAGE_PIN E11 [get_ports iic_scl]
+set_property PACKAGE_PIN M10 [get_ports iic_sda]
+set_property IOSTANDARD LVCMOS33 [get_ports iic_scl]
+set_property IOSTANDARD LVCMOS33 [get_ports iic_sda]
