@@ -1,0 +1,129 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Thu Mar 12 18:40:56 2026
+| Host         : DESKTOP-SO28C04 running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file top_control_sets_placed.rpt
+| Design       : top
+| Device       : xc7s6
+------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    51 |
+|    Minimum number of control sets                        |    51 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |   100 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    51 |
+| >= 0 to < 4        |     3 |
+| >= 4 to < 6        |     5 |
+| >= 6 to < 8        |    35 |
+| >= 8 to < 10       |     1 |
+| >= 10 to < 12      |     1 |
+| >= 12 to < 14      |     1 |
+| >= 14 to < 16      |     1 |
+| >= 16              |     4 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               0 |            0 |
+| No           | No                    | Yes                    |              62 |           16 |
+| No           | Yes                   | No                     |              22 |            9 |
+| Yes          | No                    | No                     |             228 |           59 |
+| Yes          | No                    | Yes                    |             132 |           39 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++-----------------------------+-------------------------------------------+------------------+------------------+----------------+--------------+
+|         Clock Signal        |               Enable Signal               | Set/Reset Signal | Slice Load Count | Bel Load Count | Bels / Slice |
++-----------------------------+-------------------------------------------+------------------+------------------+----------------+--------------+
+|  u_counter/D[9]             |                                           | rst_IBUF         |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/u_uart/tx_o_i_1_n_0           | rst_IBUF         |                1 |              1 |         1.00 |
+| ~u_counter/bcd_t_o_reg[3]_0 |                                           | rst_IBUF         |                2 |              2 |         1.00 |
+|  clk_IBUF_BUFG              | u_counter/bcd_h_o[3]_i_1_n_0              |                  |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG              | u_key_top/key_read_value/E[0]             | rst_IBUF         |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/u_uart/tx_bit_cnt[3]_i_1_n_0  | rst_IBUF         |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG              | u_counter/bcd_t_o[3]_i_1_n_0              | rst_IBUF         |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/p_0_in_0[1]                   | rst_IBUF         |                2 |              5 |         2.50 |
+|  clk_IBUF_BUFG              | u_uart_fifo/u_uart/tx_busy_reg_0[0]       | rst_IBUF         |                2 |              6 |         3.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_str_cnt                    | rst_IBUF         |                2 |              6 |         3.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[11][6]_i_1_n_0        |                  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/user_tx_en                    | rst_IBUF         |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[10][6]_i_1_n_0        |                  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[25][6]_i_1_n_0        |                  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[29][6]_i_1_n_0        |                  |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[0][6]_i_1_n_0         |                  |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[19][6]_i_1_n_0        |                  |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[23][6]_i_1_n_0        |                  |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[13][6]_i_1_n_0        |                  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[17][6]_i_1_n_0        |                  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[21][6]_i_1_n_0        |                  |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[12][6]_i_1_n_0        |                  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[14][6]_i_1_n_0        |                  |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[1][6]_i_1_n_0         |                  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[2][6]_i_1_n_0         |                  |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[4][6]_i_1_n_0         |                  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[28][6]_i_1_n_0        |                  |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[31][6]_i_1_n_0        |                  |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[3][6]_i_1_n_0         |                  |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[7][6]_i_1_n_0         |                  |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[9][6]_i_1_n_0         |                  |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[16][6]_i_1_n_0        |                  |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[15][6]_i_1_n_0        |                  |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[20][6]_i_1_n_0        |                  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[22][6]_i_1_n_0        |                  |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[24][6]_i_1_n_0        |                  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[26][6]_i_1_n_0        |                  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[6][6]_i_1_n_0         |                  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[8][6]_i_1_n_0         |                  |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[30][6]_i_1_n_0        |                  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[18][6]_i_1_n_0        |                  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[27][6]_i_1_n_0        |                  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_fifo[5][6]_i_1_n_0         |                  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG              | u_key_top/u_tick_100/tick_100             | rst_IBUF         |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/u_uart/tx_data_reg[9]_i_1_n_0 | rst_IBUF         |                2 |             10 |         5.00 |
+|  clk_IBUF_BUFG              | u_uart_fifo/u_uart/E[0]                   | rst_IBUF         |                3 |             12 |         4.00 |
+|  clk_IBUF_BUFG              | u_seg_proc/u_tick_1k/tick_1k              | rst_IBUF         |                4 |             15 |         3.75 |
+|                             |                                           | rst_IBUF         |                6 |             19 |         3.17 |
+|  clk_IBUF_BUFG              | u_uart_fifo/tx_str_data_reg               | rst_IBUF         |                4 |             22 |         5.50 |
+|  clk_IBUF_BUFG              | u_uart_fifo/u_uart/cnt[27]_i_1_n_0        | rst_IBUF         |               10 |             28 |         2.80 |
+|  clk_IBUF_BUFG              |                                           | rst_IBUF         |               16 |             62 |         3.88 |
++-----------------------------+-------------------------------------------+------------------+------------------+----------------+--------------+
+
+

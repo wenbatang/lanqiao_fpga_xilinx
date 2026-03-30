@@ -1,0 +1,43 @@
+F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni3/rtl/user/key_proc.v {1 {vlog -work work -vopt -stats=none F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni3/rtl/user/key_proc.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module key_proc
+
+Top level modules:
+	key_proc
+
+} {} {}} F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni3/rtl/user/led_proc.v {1 {vlog -work work -vopt -stats=none F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni3/rtl/user/led_proc.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module led_proc
+
+Top level modules:
+	led_proc
+
+} {} {}} F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni3/rtl/driver/clock.v {1 {vlog -work work -vopt -stats=none F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni3/rtl/driver/clock.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module clock
+
+Top level modules:
+	clock
+
+} {} {}} F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni3/rtl/driver/key_read.v {1 {vlog -work work -vopt -stats=none F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni3/rtl/driver/key_read.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module key_read
+
+Top level modules:
+	key_read
+
+} {} {}} F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni3/rtl/driver/led_disp.v {1 {vlog -work work -vopt -stats=none F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni3/rtl/driver/led_disp.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module led_disp
+
+Top level modules:
+	led_disp
+
+} {} {}} F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni3/rtl/user/seg_proc.v {1 {vlog -work work -vopt -stats=none F:/work/bluebridge/lanqiao_fpga_xilinx/lianxi/2025/moni3/rtl/user/seg_proc.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module seg_proc
+
+Top level modules:
+	seg_proc
+
+} {} {}}

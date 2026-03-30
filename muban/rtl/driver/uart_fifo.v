@@ -12,7 +12,7 @@ module uart_fifo #(
     input wire [63:0] tx_str_data,
     input wire [3:0]  tx_str_len,
     input wire        tx_str_en,
-    output wire       tx_str_busy,   //搬运FIFO时未1,不可发送字符串
+    output wire       tx_str_busy,   //搬运FIFO时为1,不可发送字符串
 
     //rx
     output reg [63:0] rx_str_data,   
